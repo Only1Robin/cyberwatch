@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-28T15:37:00+00:00",
+  "updated": "2026-11-28T18:34:54+00:00",
   "items": [
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "published": "2026-11-28T17:45:59+00:00",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
       "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
@@ -4705,15 +4714,6 @@
       "source": "The Hacker News",
       "published": "2026-11-09T14:31:29+00:00",
       "summary": "The South Asian cyber espionage group known as Bitter (aka APT-C-08, APT-Q-37, Hazy Tiger, Orange Yali, T-APT-17, and TA397) has been observed targeting South Asian organizations with a previously unreported remote access trojan called PapRAT. \"PapRAT has both C++ and Rust implementations,\" Fortinet",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Revolve Puts Data Breach Victim Count at 1.5 Million",
-      "link": "https://www.securityweek.com/revolve-puts-data-breach-victim-count-at-1-5-million/",
-      "source": "SecurityWeek",
-      "published": "2026-11-09T14:08:08+00:00",
-      "summary": "Online fashion retailer Revolve has told regulators that the September cyberattack affected more than 1.5 million individuals. The post Revolve Puts Data Breach Victim Count at 1.5 Million appeared first on SecurityWeek.",
       "cves": [],
       "software_hints": []
     }
