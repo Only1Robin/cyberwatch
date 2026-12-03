@@ -1,6 +1,269 @@
 {
-  "updated": "2026-12-02T00:59:44+00:00",
+  "updated": "2026-12-03T01:30:07+00:00",
   "items": [
+    {
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T22:32:39+00:00",
+      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T21:06:22+00:00",
+      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T20:57:23+00:00",
+      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T19:30:57+00:00",
+      "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T19:28:48+00:00",
+      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T17:18:56+00:00",
+      "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T16:06:23+00:00",
+      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News",
+      "published": "2026-12-02T15:30:43+00:00",
+      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prote",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "published": "2026-12-02T15:17:48+00:00",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News",
+      "published": "2026-12-02T14:57:04+00:00",
+      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+      "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T14:40:38+00:00",
+      "summary": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+      "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T14:24:38+00:00",
+      "summary": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+      "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T14:00:00+00:00",
+      "summary": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T13:59:24+00:00",
+      "summary": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News",
+      "published": "2026-12-02T13:30:23+00:00",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4she",
+      "cves": [
+        "CVE-2026-124827"
+      ],
+      "software_hints": []
+    },
+    {
+      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T13:11:38+00:00",
+      "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T13:05:42+00:00",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "source": "CISA Advisories",
+      "published": "2026-12-02T12:00:00+00:00",
+      "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.&nbsp; This guide, developed by the U.S. Army, Cybersecuri",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+      "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T11:50:57+00:00",
+      "summary": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T11:33:56+00:00",
+      "summary": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T11:31:04+00:00",
+      "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "source": "The Hacker News",
+      "published": "2026-12-02T11:30:00+00:00",
+      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thin",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+      "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T10:55:11+00:00",
+      "summary": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T10:47:13+00:00",
+      "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK&#8217;s Hardest AI Hacking Test Doesn&#8217;t Survive Its First Round appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T10:16:28+00:00",
+      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "source": "The Hacker News",
+      "published": "2026-12-02T09:26:17+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. tow",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Google upgrades Android security and scam protection features",
+      "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02T08:54:02+00:00",
+      "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+      "source": "SecurityWeek",
+      "published": "2026-12-02T08:15:56+00:00",
+      "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "The Hacker News",
+      "published": "2026-12-02T06:22:12+00:00",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shell",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
       "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
@@ -4434,271 +4697,6 @@
       "source": "The Hacker News",
       "published": "2026-11-12T06:42:47+00:00",
       "summary": "Starting Tuesday, an attacker used stolen credentials for 4,837 GitHub accounts to plant a secret stealer in repositories those accounts could write to, according to Aikido Security, a security software company. The stealer is built to take the secrets and cloud credentials that a repository's CI wo",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Critical Apache HTTP/2 Flaw Could Let Unauthenticated Attackers Execute Code Remotely",
-      "link": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html",
-      "source": "The Hacker News",
-      "published": "2026-11-12T05:12:26+00:00",
-      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module, mod_http2, can let a remote attacker run code on the server. Tracked as CVE-2026-119618, it affects versions 2.4.55 through 2.4.70 and is fixed in version 2.4.71, released yesterday. Only servers with HTTP/2 enabled are affected, according to Re",
-      "cves": [
-        "CVE-2026-119618"
-      ],
-      "software_hints": []
-    },
-    {
-      "title": "ScreenConnect Attacks Target at Least 288 Endpoints Across 48 Organizations With Rogue Clients",
-      "link": "https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html",
-      "source": "The Hacker News",
-      "published": "2026-11-12T04:39:48+00:00",
-      "summary": "ConnectWise has taken the precautionary step of disabling five third-party extensions in partner environments following reports of unauthorized access. In an advisory posted on its site, the company said there is no evidence that the incident involves a compromise of its infrastructure or a vulnerab",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Baker Tilly notifies clients of data breach at third-party provider",
-      "link": "https://www.bleepingcomputer.com/news/security/baker-tilly-notifies-clients-of-data-breach-at-third-party-provider/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T23:01:31+00:00",
-      "summary": "The Baker Tilly Advisory Group is notifying clients that a data breach has compromised certain personal information about them and their dependents. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Active ScreenConnect attacks breach MSPs, impact dozens of organizations",
-      "link": "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T22:56:21+00:00",
-      "summary": "ConnectWise is investigating an active malware campaign targeting managed service providers (MSPs) that uses compromised ScreenConnect environments to deploy rogue remote-access clients to customer devices. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "eMudhra revokes 8 more CA certificates after private key mishap",
-      "link": "https://www.bleepingcomputer.com/news/security/emudhra-revokes-8-more-ca-certificates-after-private-key-mishap/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T21:27:40+00:00",
-      "summary": "Certificate authority eMudhra has revoked eight additional intermediate CA certificates after an investigation into its recent certificate security incident found improper handling of private keys during the certificate-generation process. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Notion says Fireworks breach exposed customer AI chat transcripts",
-      "link": "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T20:54:20+00:00",
-      "summary": "Notion, the digital workspace platform, disclosed that a security breach at its AI infrastructure provider, Fireworks AI, exposed Notion AI chat transcripts in a small number of workspaces. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "source": "Krebs on Security",
-      "published": "2026-11-11T18:06:01+00:00",
-      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over ",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Today: CISO Forum Virtual Summit 2026 Day 2 – Join Cybersecurity Leaders Online",
-      "link": "https://www.securityweek.com/today-ciso-forum-virtual-summit-2026-join-global-cybersecurity-leaders/",
-      "source": "SecurityWeek",
-      "published": "2026-11-11T16:29:42+00:00",
-      "summary": "Designed for cybersecurity leaders, this immersive two-day virtual event is your premier destination to discuss, share, and learn innovative risk management and defense strategies defining the modern enterprise. The post Today: CISO Forum Virtual Summit 2026 Day 2 &#8211; Join Cybersecurity Leaders ",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Maersk confirms data breach as WhiteArmor ransomware demands $5 million",
-      "link": "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T16:24:18+00:00",
-      "summary": "Maersk announced that a threat actor gained unauthorized access to a local legacy system inherited through an earlier acquisition and extracted data from it. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Critical Zoom Workplace Flaw Could Allow Unauthenticated Remote Privilege Escalation",
-      "link": "https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
-      "source": "The Hacker News",
-      "published": "2026-11-11T16:12:46+00:00",
-      "summary": "Zoom has released software updates to address two security flaws impacting Zoom Workplace for Windows, including a critical bug that could result in privilege escalation on affected systems. The vulnerabilities are listed below - CVE-2026-108186 (CVSS score: 9.6) - An improper input validation vulne",
-      "cves": [
-        "CVE-2026-108186"
-      ],
-      "software_hints": []
-    },
-    {
-      "title": "Critical Xen Orchestra Flaws Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-xen-orchestra-flaws-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "published": "2026-11-11T15:42:47+00:00",
-      "summary": "A critical authentication bypass allows attackers to execute arbitrary code as admin and take over XCP-ng nodes. The post Critical Xen Orchestra Flaws Exploited in Attacks appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets",
-      "link": "https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html",
-      "source": "The Hacker News",
-      "published": "2026-11-11T15:34:27+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which an emerging agentic penetration testing platform called AntiFox has been used to steal Amazon Web Services (AWS) credentials and pivot laterally into compromised environments. \"In several recently observed intrusions, Alibaba Cl",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Hackers use AntiFox AI agents in AWS credential-theft attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T15:12:59+00:00",
-      "summary": "Attackers are using Alibaba Cloud to host self-managed instances of AntiFox, an open-source agentic penetration testing platform, to target web services and AWS environments. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "eBPF Rootkits: Why Underground Actors Are Taking Notice",
-      "link": "https://www.bleepingcomputer.com/news/security/ebpf-rootkits-why-underground-actors-are-taking-notice/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T15:01:11+00:00",
-      "summary": "Linux eBPF rootkits can hide malicious activity and evade traditional detection methods without loading kernel modules. Flare reveals how these techniques are spreading through underground forums, where threat actors are sharing rootkit source code, tutorials, and exploits targeting Linux systems. [",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Hackers Target Qlik Sense Servers With Reverse Shells, Stage ActiveMQ and Veeam Exploits",
-      "link": "https://thehackernews.com/2026/11/hackers-target-qlik-sense-servers-with.html",
-      "source": "The Hacker News",
-      "published": "2026-11-11T14:01:00+00:00",
-      "summary": "Threat actors have been observed targeting Qlik Sense servers to unsuccessfully deliver PowerShell reverse shell commands against multiple environments in October 2026. Cynet's CyOps and Research teams said they identified the suspicious activity in October 2026 against several E.U.-based customers ",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Asus, Zoom Release Security Patches",
-      "link": "https://www.securityweek.com/asus-zoom-release-security-patches/",
-      "source": "SecurityWeek",
-      "published": "2026-11-11T13:58:38+00:00",
-      "summary": "Attackers could exploit them for command execution, memory overwrites, and privilege escalation. The post Asus, Zoom Release Security Patches appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Citrix, Ivanti Patch Critical and High-Severity Vulnerabilities",
-      "link": "https://www.securityweek.com/citrix-ivanti-patch-critical-and-high-severity-vulnerabilities/",
-      "source": "SecurityWeek",
-      "published": "2026-11-11T13:37:19+00:00",
-      "summary": "Attackers could exploit the bugs to tamper with certificate entries, achieve remote code execution, and compromise hosts. The post Citrix, Ivanti Patch Critical and High-Severity Vulnerabilities appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "N-able releases security hotfixes for zero-day vulnerabilities",
-      "link": "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T12:32:27+00:00",
-      "summary": "N-able released hotfixes to address zero-day bugs affecting its N-central remote monitoring and management (RMM) platform, which were publicly disclosed over the weekend and forced it to take vulnerable hosted environments offline. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Finite State Raises $27 Million to Secure Software and Firmware in Connected Devices",
-      "link": "https://www.securityweek.com/finite-state-raises-27-million-to-secure-software-and-firmware-in-connected-devices/",
-      "source": "SecurityWeek",
-      "published": "2026-11-11T12:24:33+00:00",
-      "summary": "The Series C round will fund international expansion and more autonomous features for the firm’s device security platform. The post Finite State Raises $27 Million to Secure Software and Firmware in Connected Devices appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Over 35,000 Grok-Built Apps Exposed Online, Some Leaking Confidential Data and Passwords",
-      "link": "https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html",
-      "source": "The Hacker News",
-      "published": "2026-11-11T12:19:40+00:00",
-      "summary": "Of the 37,571 Grok-built apps that security company Claroc found online, 35,578 were open to anyone without a sign-in, the researchers said yesterday. They included 24 apps built by staff at the social network X and at SpaceXSI, the company that makes the Grok AI assistant. Most of the open apps wer",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Fortinet Patches Nearly 100 Vulnerabilities",
-      "link": "https://www.securityweek.com/fortinet-patches-nearly-100-vulnerabilities/",
-      "source": "SecurityWeek",
-      "published": "2026-11-11T12:10:14+00:00",
-      "summary": "The massive drop comes after the company integrated frontier AI models into its product security testing. The post Fortinet Patches Nearly 100 Vulnerabilities appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "We Built An Agent That Broke All of Our Security Rules. Here's What We Learned.",
-      "link": "https://thehackernews.com/2026/11/we-built-agent-that-broke-all-of-our.html",
-      "source": "The Hacker News",
-      "published": "2026-11-11T12:01:59+00:00",
-      "summary": "We tell customers three things about securing AI agents: they need their own identities, access that fits the job they’re given, and traceability that’s separate from any human’s. That was true for us at Token as well. Then, we built an agent that broke all three by default. This helped us think thr",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "eMudhra Revokes 8 More CAs It Previously Declared Unaffected by Key Compromise",
-      "link": "https://thehackernews.com/2026/11/emudhra-revokes-8-more-cas-it.html",
-      "source": "The Hacker News",
-      "published": "2026-11-11T12:00:53+00:00",
-      "summary": "The in-house Python script behind eMudhra's October key compromise has now cost the company 8 more of its intermediate certificate authorities (CAs), even though it did not weaken their keys. Each intermediate CA has its own private key, which the company uses to sign the certificates it issues. The",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Bay Raises $50 Million to Control What Enterprise AI Agents Can Do",
-      "link": "https://www.securityweek.com/bay-raises-50-million-to-control-what-enterprise-ai-agents-can-do/",
-      "source": "SecurityWeek",
-      "published": "2026-11-11T11:30:00+00:00",
-      "summary": "Founded by three ex-IDF Unit 8200 intelligence officers, Bay is launched to provide a control plane for AI agents. The post Bay Raises $50 Million to Control What Enterprise AI Agents Can Do appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Microsoft fixes audio issues caused by September security updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-usb-audio-issues-caused-by-september-security-updates/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T11:18:36+00:00",
-      "summary": "Microsoft says the November 2026 cumulative updates resolve USB audio issues plaguing Windows users who have installed security updates released since September. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Dreeze Emerges From Stealth With $33M to Rebuild Cloud Apps After Cyberattacks",
-      "link": "https://www.securityweek.com/dreeze-emerges-from-stealth-with-33m-to-rebuild-cloud-apps-after-cyberattacks/",
-      "source": "SecurityWeek",
-      "published": "2026-11-11T11:16:40+00:00",
-      "summary": "Created by Zerto and Kashya veterans, the startup has launched a platform designed to recover whole cloud applications. The post Dreeze Emerges From Stealth With $33M to Rebuild Cloud Apps After Cyberattacks appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "ICS Patch Tuesday: Siemens Flags High-Severity Flaws, Node2Shell Exposure",
-      "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-flags-high-severity-flaws-node2shell-exposure/",
-      "source": "SecurityWeek",
-      "published": "2026-11-11T10:35:15+00:00",
-      "summary": "Pre-Patch Tuesday advisories were published by VDE CERT, Phoenix Contact, Johnson Controls, and Hitachi Energy. The post ICS Patch Tuesday: Siemens Flags High-Severity Flaws, Node2Shell Exposure appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "CISA flags Cisco BroadWorks flaw as actively exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-flags-cisco-broadworks-flaw-as-actively-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T10:12:08+00:00",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday that hackers are now exploiting a high-severity Cisco BroadWorks vulnerability in attacks. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Microsoft fixes Exchange sign-ins broken by Windows Server updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-exchange-sign-ins-broken-by-october-windows-server-updates/",
-      "source": "BleepingComputer",
-      "published": "2026-11-11T09:07:27+00:00",
-      "summary": "Microsoft has fixed Outlook sign-in and mail delivery issues on Exchange Server systems after installing the October 2026 Windows Server security updates. [...]",
       "cves": [],
       "software_hints": []
     }
