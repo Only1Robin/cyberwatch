@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-03T01:30:06+00:00",
+  "updated": "2026-12-04T03:50:35+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-87887",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "dateAdded": "2026-12-03",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-125160",
       "vendor": "TYPO3",
@@ -2390,14 +2398,6 @@
       "vendor": "Microsoft",
       "product": "Windows",
       "name": "Microsoft Windows NULL Pointer Dereference Vulnerability",
-      "dateAdded": "2026-02-10",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-21510",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Shell Protection Mechanism Failure Vulnerability",
       "dateAdded": "2026-02-10",
       "ransomwareUse": "Unknown"
     }
