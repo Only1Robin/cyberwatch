@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-04T14:14:02+00:00",
+  "updated": "2026-12-04T22:17:34+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "dateAdded": "2026-12-04",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "dateAdded": "2026-12-04",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "dateAdded": "2026-12-04",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-87887",
       "vendor": "Acronis",
@@ -2375,30 +2399,6 @@
       "product": "Notepad++",
       "name": "Notepad++ Download of Code Without Integrity Check Vulnerability",
       "dateAdded": "2026-02-12",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-40536",
-      "vendor": "SolarWinds",
-      "product": "Web Help Desk",
-      "name": "SolarWinds Web Help Desk Security Control Bypass Vulnerability",
-      "dateAdded": "2026-02-12",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-21513",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft MSHTML Framework Protection Mechanism Failure Vulnerability",
-      "dateAdded": "2026-02-10",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-21525",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows NULL Pointer Dereference Vulnerability",
-      "dateAdded": "2026-02-10",
       "ransomwareUse": "Unknown"
     }
   ]
