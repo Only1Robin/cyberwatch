@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T06:57:47+00:00",
+  "updated": "2026-12-08T21:05:39+00:00",
   "items": [
     {
       "cve": "CVE-2026-145693",
@@ -1223,7 +1223,7 @@
       "product": "Metabase",
       "name": "Metabase SQL Injection Vulnerability",
       "dateAdded": "2026-08-11",
-      "ransomwareUse": "Unknown"
+      "ransomwareUse": "Known"
     },
     {
       "cve": "CVE-2026-8037",
