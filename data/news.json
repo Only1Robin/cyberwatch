@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-07T18:15:48+00:00",
+  "updated": "2026-12-08T06:57:49+00:00",
   "items": [
+    {
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T01:25:53+00:00",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T22:32:02+00:00",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T22:15:18+00:00",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T20:30:40+00:00",
+      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T18:25:28+00:00",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "source": "The Hacker News",
+      "published": "2026-12-07T17:50:04+00:00",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\"",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
       "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
@@ -94,6 +148,19 @@
       "software_hints": []
     },
     {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "published": "2026-12-07T12:00:00+00:00",
+      "summary": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerabil",
+      "cves": [
+        "CVE-2026-145693"
+      ],
+      "software_hints": [
+        "Microsoft Exchange Server"
+      ]
+    },
+    {
       "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
       "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
       "source": "The Hacker News",
@@ -156,6 +223,19 @@
       ]
     },
     {
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T09:34:17+00:00",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "software_hints": [
+        "Microsoft Azure API Management (APIM)"
+      ]
+    },
+    {
       "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
@@ -191,7 +271,9 @@
       "cves": [
         "CVE-2026-145693"
       ],
-      "software_hints": []
+      "software_hints": [
+        "Microsoft Exchange Server"
+      ]
     },
     {
       "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
@@ -4627,78 +4709,6 @@
       "source": "BleepingComputer",
       "published": "2026-11-16T16:43:24+00:00",
       "summary": "Microsoft says a software bug introduced in July caused last week's worldwide Microsoft 365 outage, triggering a cascading failure that left more than 80% of its networking gateway servers unresponsive. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Cursor Supply Chain Attack Started at Fireworks AI",
-      "link": "https://www.securityweek.com/cursor-supply-chain-attack-started-at-fireworks/",
-      "source": "SecurityWeek",
-      "published": "2026-11-16T15:45:43+00:00",
-      "summary": "The attacker stole an access key from Fireworks and used it to exfiltrate credentials that enabled them to push malicious Claude Code extension copies. The post Cursor Supply Chain Attack Started at Fireworks AI appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Fandango says hackers stole payment card details from checkout pages",
-      "link": "https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages/",
-      "source": "BleepingComputer",
-      "published": "2026-11-16T15:44:21+00:00",
-      "summary": "Ticket seller Fandango Media is notifying customers about a data breach that exposed payment card details entered on its checkout pages. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Google Project Zero Sets Course for 30-Day Disclosure Deadline",
-      "link": "https://www.securityweek.com/google-project-zero-sets-course-for-30-day-disclosure-deadline/",
-      "source": "SecurityWeek",
-      "published": "2026-11-16T15:31:25+00:00",
-      "summary": "It will move to a 60-day vulnerability disclosure window in February 2027 and to a 30-day window in January 2028. The post Google Project Zero Sets Course for 30-Day Disclosure Deadline appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks",
-      "link": "https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/",
-      "source": "SecurityWeek",
-      "published": "2026-11-16T15:07:32+00:00",
-      "summary": "Chinese threat actors are broadly adopting the agentic AI penetration testing framework to accelerate their attacks. The post Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "7 Tips For Complying with CJIS Password and MFA Requirements",
-      "link": "https://www.bleepingcomputer.com/news/security/7-tips-for-complying-with-cjis-password-and-mfa-requirements/",
-      "source": "BleepingComputer",
-      "published": "2026-11-16T15:01:11+00:00",
-      "summary": "The FBI's latest CJIS Security Policy requires law enforcement agencies to strengthen password protections and enforce MFA across privileged and non-privileged accounts. Specops Software outlines seven practical steps to meet these requirements, block compromised passwords, and maintain compliance. ",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Google warns that fully-automated AI attacks are coming soon",
-      "link": "https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/",
-      "source": "BleepingComputer",
-      "published": "2026-11-16T14:00:00+00:00",
-      "summary": "Threat actors are now relying on agentic workflows powered by AI-based offensive frameworks to automate vulnerability discovery and exploitation, accelerating attacks to machine speed. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
-      "link": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-      "source": "The Hacker News",
-      "published": "2026-11-16T14:00:00+00:00",
-      "summary": "Google on Monday revealed that adversarial use of artificial intelligence (AI) by threat actors has gone beyond manual prompting to deploying autonomous multi-agent offensive frameworks like ARTEX, CAIRN, CyberStrikeAI, and PentAGI to execute multi-stage intrusions at greater operational velocity. I",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days",
-      "link": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
-      "source": "The Hacker News",
-      "published": "2026-11-16T13:27:20+00:00",
-      "summary": "A default password opened doors it never should have. A trusted update delivered malware. Even a security feature became a way to break in. Different stories, same problem: the things meant to protect us aren't always doing their job. Meanwhile, AI is making bug hunting faster, old flaws are still p",
       "cves": [],
       "software_hints": []
     }

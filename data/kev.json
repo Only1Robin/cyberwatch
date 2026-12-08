@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-07T18:15:47+00:00",
+  "updated": "2026-12-08T06:57:47+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-145693",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "dateAdded": "2026-12-07",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-139934",
       "vendor": "Microsoft",
@@ -2390,14 +2398,6 @@
       "vendor": "Microsoft",
       "product": "Configuration Manager",
       "name": "Microsoft Configuration Manager SQL Injection Vulnerability",
-      "dateAdded": "2026-02-12",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-15556",
-      "vendor": "Notepad++",
-      "product": "Notepad++",
-      "name": "Notepad++ Download of Code Without Integrity Check Vulnerability",
       "dateAdded": "2026-02-12",
       "ransomwareUse": "Unknown"
     }
