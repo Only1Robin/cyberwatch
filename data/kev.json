@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-10T02:13:52+00:00",
+  "updated": "2026-12-10T17:38:00+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "dateAdded": "2026-12-10",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-10",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "dateAdded": "2026-12-10",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-23871",
       "vendor": "Meta Platforms",
@@ -2375,30 +2399,6 @@
       "product": "Webmail",
       "name": "RoundCube Webmail Cross-site Scripting Vulnerability",
       "dateAdded": "2026-02-20",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2021-22175",
-      "vendor": "GitLab",
-      "product": "GitLab",
-      "name": "GitLab Server-Side Request Forgery (SSRF) Vulnerability",
-      "dateAdded": "2026-02-18",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-22769",
-      "vendor": "Dell",
-      "product": "RecoverPoint for Virtual Machines (RP4VMs)",
-      "name": "Dell RecoverPoint for Virtual Machines (RP4VMs) Use of Hard-coded Credentials Vulnerability",
-      "dateAdded": "2026-02-18",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2020-7796",
-      "vendor": "Synacor",
-      "product": "Zimbra Collaboration Suite",
-      "name": "Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability",
-      "dateAdded": "2026-02-17",
       "ransomwareUse": "Unknown"
     }
   ]
