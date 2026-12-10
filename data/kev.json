@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-09T09:13:29+00:00",
+  "updated": "2026-12-10T02:13:52+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "dateAdded": "2026-12-09",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "dateAdded": "2026-12-09",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "name": "Microsoft .NET Framework Code Injection Vulnerability",
+      "dateAdded": "2026-12-09",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "dateAdded": "2026-12-09",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "dateAdded": "2026-12-09",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "dateAdded": "2026-12-09",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-145693",
       "vendor": "Microsoft",
@@ -2351,54 +2399,6 @@
       "product": "Zimbra Collaboration Suite",
       "name": "Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability",
       "dateAdded": "2026-02-17",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2024-7694",
-      "vendor": "TeamT5",
-      "product": "ThreatSonar Anti-Ransomware",
-      "name": "TeamT5 ThreatSonar Anti-Ransomware Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "dateAdded": "2026-02-17",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2008-0015",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability",
-      "dateAdded": "2026-02-17",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-2441",
-      "vendor": "Google",
-      "product": "Chromium",
-      "name": "Google Chromium CSS Use-After-Free Vulnerability",
-      "dateAdded": "2026-02-17",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-1731",
-      "vendor": "BeyondTrust",
-      "product": "Remote Support (RS) and Privileged Remote Access (PRA)",
-      "name": "BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability",
-      "dateAdded": "2026-02-13",
-      "ransomwareUse": "Known"
-    },
-    {
-      "cve": "CVE-2026-20700",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "name": "Apple Multiple Buffer Overflow Vulnerability",
-      "dateAdded": "2026-02-12",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2024-43468",
-      "vendor": "Microsoft",
-      "product": "Configuration Manager",
-      "name": "Microsoft Configuration Manager SQL Injection Vulnerability",
-      "dateAdded": "2026-02-12",
       "ransomwareUse": "Unknown"
     }
   ]
