@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:38:00+00:00",
+  "updated": "2026-12-11T08:49:32+00:00",
   "items": [
     {
       "cve": "CVE-2026-136858",
@@ -26,6 +26,14 @@
       "ransomwareUse": "Unknown"
     },
     {
+      "cve": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "dateAdded": "2026-12-10",
+      "ransomwareUse": "Unknown"
+    },
+    {
       "cve": "CVE-2026-23871",
       "vendor": "Meta Platforms",
       "product": "WhatsApp",
@@ -47,7 +55,7 @@
       "product": ".NET Framework",
       "name": "Microsoft .NET Framework Code Injection Vulnerability",
       "dateAdded": "2026-12-09",
-      "ransomwareUse": "Unknown"
+      "ransomwareUse": "Known"
     },
     {
       "cve": "CVE-2026-145717",
@@ -2390,14 +2398,6 @@
       "vendor": "Roundcube",
       "product": "Webmail",
       "name": "RoundCube Webmail Deserialization of Untrusted Data Vulnerability",
-      "dateAdded": "2026-02-20",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-68461",
-      "vendor": "Roundcube",
-      "product": "Webmail",
-      "name": "RoundCube Webmail Cross-site Scripting Vulnerability",
       "dateAdded": "2026-02-20",
       "ransomwareUse": "Unknown"
     }
