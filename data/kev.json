@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-11T08:49:32+00:00",
+  "updated": "2026-12-12T02:04:57+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "dateAdded": "2026-12-11",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-136858",
       "vendor": "JetBrains",
@@ -2391,14 +2399,6 @@
       "product": "FileZen",
       "name": "Soliton Systems K.K FileZen OS Command Injection Vulnerability",
       "dateAdded": "2026-02-24",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-49113",
-      "vendor": "Roundcube",
-      "product": "Webmail",
-      "name": "RoundCube Webmail Deserialization of Untrusted Data Vulnerability",
-      "dateAdded": "2026-02-20",
       "ransomwareUse": "Unknown"
     }
   ]
