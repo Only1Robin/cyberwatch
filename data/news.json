@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-12T17:39:46+00:00",
+  "updated": "2026-12-13T07:16:28+00:00",
   "items": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "published": "2026-12-13T06:14:43+00:00",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as S",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "published": "2026-12-12T17:50:56+00:00",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
       "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
@@ -4738,24 +4756,6 @@
       "source": "BleepingComputer",
       "published": "2026-11-22T15:43:04+00:00",
       "summary": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-      "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-      "source": "BleepingComputer",
-      "published": "2026-11-22T15:15:25+00:00",
-      "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-      "link": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-      "source": "The Hacker News",
-      "published": "2026-11-22T05:06:55+00:00",
-      "summary": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt",
       "cves": [],
       "software_hints": []
     }
