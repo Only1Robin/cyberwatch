@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-13T07:16:28+00:00",
+  "updated": "2026-12-14T00:27:09+00:00",
   "items": [
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "published": "2026-12-13T15:26:13+00:00",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
       "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
@@ -4747,15 +4756,6 @@
       "source": "BleepingComputer",
       "published": "2026-11-22T18:45:37+00:00",
       "summary": "GL.iNet has confirmed that hackers exploited a vulnerability in its cloud remote management services to install custom malware on customers' routers and KVM devices, with some affected users reporting backdoors and reverse shells giving remote access to infected devices. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-      "link": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-      "source": "BleepingComputer",
-      "published": "2026-11-22T15:43:04+00:00",
-      "summary": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]",
       "cves": [],
       "software_hints": []
     }
