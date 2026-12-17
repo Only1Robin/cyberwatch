@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-17T01:41:28+00:00",
+  "updated": "2026-12-17T09:11:37+00:00",
   "items": [
+    {
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T08:01:26+00:00",
+      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The depa",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T07:14:15+00:00",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+      "source": "SecurityWeek",
+      "published": "2026-12-17T05:31:30+00:00",
+      "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T05:16:22+00:00",
+      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to b",
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "software_hints": [
+        "Fortinet FortiWeb"
+      ]
+    },
     {
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
@@ -4714,49 +4754,6 @@
       "source": "BleepingComputer",
       "published": "2026-11-27T14:22:06+00:00",
       "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "published": "2026-11-27T12:00:00+00:00",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability&nbsp; CVE-2026-136716 Drupal Core",
-      "cves": [
-        "CVE-2026-120705",
-        "CVE-2026-129243",
-        "CVE-2026-136716"
-      ],
-      "software_hints": [
-        "OSGeo GeoServer",
-        "Drupal Core"
-      ]
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "source": "The Hacker News",
-      "published": "2026-11-27T11:49:34+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.code",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T11:18:36+00:00",
-      "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "source": "SecurityWeek",
-      "published": "2026-11-27T11:00:00+00:00",
-      "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWee",
       "cves": [],
       "software_hints": []
     }
