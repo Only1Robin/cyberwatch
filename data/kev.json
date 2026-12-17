@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-17T17:34:10+00:00",
+  "updated": "2026-12-17T21:43:43+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-17",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "dateAdded": "2026-12-17",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "dateAdded": "2026-12-17",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2022-32793",
       "vendor": "Apple",
@@ -2375,30 +2399,6 @@
       "product": "BIG-IP",
       "name": "F5 BIG-IP Stack-Based Buffer Overflow Vulnerability",
       "dateAdded": "2026-03-27",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-33634",
-      "vendor": "Aquasecurity",
-      "product": "Trivy",
-      "name": "Aquasecurity Trivy Embedded Malicious Code Vulnerability",
-      "dateAdded": "2026-03-26",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-33017",
-      "vendor": "Langflow",
-      "product": "Langflow",
-      "name": "Langflow Code Injection Vulnerability",
-      "dateAdded": "2026-03-25",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-32432",
-      "vendor": "Craft CMS",
-      "product": "Craft CMS",
-      "name": "Craft CMS Code Injection Vulnerability",
-      "dateAdded": "2026-03-20",
       "ransomwareUse": "Unknown"
     }
   ]
