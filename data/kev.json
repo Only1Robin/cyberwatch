@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:15:16+00:00",
+  "updated": "2026-12-17T01:41:26+00:00",
   "items": [
     {
       "cve": "CVE-2022-32793",
@@ -166,6 +166,14 @@
       "vendor": "Cisco",
       "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
       "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "dateAdded": "2026-12-16",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
       "dateAdded": "2026-12-16",
       "ransomwareUse": "Unknown"
     },
@@ -2390,14 +2398,6 @@
       "vendor": "Craft CMS",
       "product": "Craft CMS",
       "name": "Craft CMS Code Injection Vulnerability",
-      "dateAdded": "2026-03-20",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-54068",
-      "vendor": "Laravel",
-      "product": "Livewire",
-      "name": "Laravel Livewire Code Injection Vulnerability",
       "dateAdded": "2026-03-20",
       "ransomwareUse": "Unknown"
     }

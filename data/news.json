@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-16T19:15:18+00:00",
+  "updated": "2026-12-17T01:41:28+00:00",
   "items": [
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T01:34:34+00:00",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-16T22:32:21+00:00",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source": "BleepingComputer",
+      "published": "2026-12-16T21:37:40+00:00",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "source": "BleepingComputer",
+      "published": "2026-12-16T20:46:03+00:00",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "BleepingComputer",
+      "published": "2026-12-16T20:42:34+00:00",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "The Hacker News",
+      "published": "2026-12-16T19:26:51+00:00",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, t",
+      "cves": [
+        "CVE-2026-145930"
+      ],
+      "software_hints": []
+    },
     {
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -9,6 +65,19 @@
       "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
       "cves": [],
       "software_hints": []
+    },
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "The Hacker News",
+      "published": "2026-12-16T18:49:03+00:00",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, whic",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "software_hints": [
+        "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software"
+      ]
     },
     {
       "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
@@ -118,7 +187,7 @@
       "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "source": "The Hacker News",
       "published": "2026-12-16T12:54:08+00:00",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whe",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key us",
       "cves": [],
       "software_hints": []
     },
@@ -130,6 +199,21 @@
       "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.",
       "cves": [],
       "software_hints": []
+    },
+    {
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "published": "2026-12-16T12:00:00+00:00",
+      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp; CVE-2022-3",
+      "cves": [
+        "CVE-2022-0342",
+        "CVE-2022-26771"
+      ],
+      "software_hints": [
+        "Zyxel Multiple Firewalls",
+        "Apple Multiple Products"
+      ]
     },
     {
       "title": "Rebuild the planet",
@@ -1238,7 +1322,9 @@
       "cves": [
         "CVE-2026-145705"
       ],
-      "software_hints": []
+      "software_hints": [
+        "Microsoft Windows"
+      ]
     },
     {
       "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
@@ -1967,7 +2053,9 @@
       "cves": [
         "CVE-2026-145705"
       ],
-      "software_hints": []
+      "software_hints": [
+        "Microsoft Windows"
+      ]
     },
     {
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
@@ -4669,80 +4757,6 @@
       "source": "SecurityWeek",
       "published": "2026-11-27T11:00:00+00:00",
       "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWee",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "source": "The Hacker News",
-      "published": "2026-11-27T10:32:18+00:00",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone ",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T10:10:15+00:00",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T09:56:36+00:00",
-      "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "link": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-      "source": "SecurityWeek",
-      "published": "2026-11-27T09:30:54+00:00",
-      "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News",
-      "published": "2026-11-27T09:29:30+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs direct",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T09:08:16+00:00",
-      "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "source": "BleepingComputer",
-      "published": "2026-11-27T08:06:58+00:00",
-      "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "cves": [
-        "CVE-2026-99362"
-      ],
-      "software_hints": []
-    },
-    {
-      "title": "Hex Package Manager Warns of Potential Data Breach",
-      "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-      "source": "SecurityWeek",
-      "published": "2026-11-27T07:44:49+00:00",
-      "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek.",
       "cves": [],
       "software_hints": []
     }
