@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:43:46+00:00",
+  "updated": "2026-12-18T03:42:33+00:00",
   "items": [
     {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -280,10 +280,10 @@
       "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "source": "CISA Advisories",
       "published": "2026-12-17T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 ",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment ",
       "cves": [
-        "CVE-2026-1234",
-        "CVE-2026-12345"
+        "CVE-2026-155310",
+        "CVE-2026-155311"
       ],
       "software_hints": []
     },
