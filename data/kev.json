@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-18T17:17:06+00:00",
+  "updated": "2026-12-18T21:30:52+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab SQL Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-151754",
       "vendor": "Barracuda Networks",
@@ -318,22 +398,6 @@
       "vendor": "Microsoft",
       "product": "Azure API Management (APIM)",
       "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-12-04",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-80325",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "dateAdded": "2026-12-04",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-80326",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
       "dateAdded": "2026-12-04",
       "ransomwareUse": "Unknown"
     },
@@ -2335,70 +2399,6 @@
       "product": "Acrobat",
       "name": "Adobe Acrobat Use-After-Free Vulnerability",
       "dateAdded": "2026-04-13",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-21643",
-      "vendor": "Fortinet",
-      "product": "FortiClient EMS",
-      "name": "Fortinet FortiClient EMS SQL Injection Vulnerability",
-      "dateAdded": "2026-04-13",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-34621",
-      "vendor": "Adobe",
-      "product": "Acrobat and Reader",
-      "name": "Adobe Acrobat and Reader Prototype Pollution Vulnerability",
-      "dateAdded": "2026-04-13",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-1340",
-      "vendor": "Ivanti",
-      "product": "Endpoint Manager Mobile (EPMM)",
-      "name": "Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability",
-      "dateAdded": "2026-04-08",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-35616",
-      "vendor": "Fortinet",
-      "product": "FortiClient EMS",
-      "name": "Fortinet FortiClient EMS Improper Access Control Vulnerability",
-      "dateAdded": "2026-04-06",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-3502",
-      "vendor": "TrueConf",
-      "product": "Client",
-      "name": "TrueConf Client Download of Code Without Integrity Check Vulnerability",
-      "dateAdded": "2026-04-02",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-5281",
-      "vendor": "Google",
-      "product": "Dawn",
-      "name": "Google Dawn Use-After-Free Vulnerability",
-      "dateAdded": "2026-04-01",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-3055",
-      "vendor": "Citrix",
-      "product": "NetScaler",
-      "name": "Citrix NetScaler Out-of-Bounds Read Vulnerability",
-      "dateAdded": "2026-03-30",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-53521",
-      "vendor": "F5",
-      "product": "BIG-IP",
-      "name": "F5 BIG-IP Stack-Based Buffer Overflow Vulnerability",
-      "dateAdded": "2026-03-27",
       "ransomwareUse": "Unknown"
     }
   ]

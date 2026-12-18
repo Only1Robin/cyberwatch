@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-18T17:17:08+00:00",
+  "updated": "2026-12-18T21:30:54+00:00",
   "items": [
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T21:11:31+00:00",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T20:12:09+00:00",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T19:54:51+00:00",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "published": "2026-12-18T17:45:31+00:00",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "published": "2026-12-18T17:44:35+00:00",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
@@ -54,6 +99,22 @@
       "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t",
       "cves": [],
       "software_hints": []
+    },
+    {
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "published": "2026-12-18T12:00:00+00:00",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoic",
+      "cves": [
+        "CVE-2026-146857",
+        "CVE-2026-146859",
+        "CVE-2026-146868"
+      ],
+      "software_hints": [
+        "Mitel MiCollab",
+        "Mitel MiCollab and MiVoice"
+      ]
     },
     {
       "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
@@ -3942,9 +4003,7 @@
         "CVE-2026-80325",
         "CVE-2026-80326"
       ],
-      "software_hints": [
-        "Ping Identity PingIDM"
-      ]
+      "software_hints": []
     },
     {
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
@@ -4726,62 +4785,6 @@
       "source": "The Hacker News",
       "published": "2026-12-01T16:50:26+00:00",
       "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise y",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "source": "The Hacker News",
-      "published": "2026-12-01T16:31:45+00:00",
-      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine o",
-      "cves": [
-        "CVE-2026-97631"
-      ],
-      "software_hints": []
-    },
-    {
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "source": "BleepingComputer",
-      "published": "2026-12-01T16:10:33+00:00",
-      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "source": "The Hacker News",
-      "published": "2026-12-01T15:40:23+00:00",
-      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Why the Service Desk Must Rethink Identity Verification",
-      "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-      "source": "BleepingComputer",
-      "published": "2026-12-01T15:01:11+00:00",
-      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "source": "BleepingComputer",
-      "published": "2026-12-01T14:18:36+00:00",
-      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "easyDNS Data Breach Impacts Customer Information",
-      "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-      "source": "SecurityWeek",
-      "published": "2026-12-01T13:37:38+00:00",
-      "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek.",
       "cves": [],
       "software_hints": []
     }
