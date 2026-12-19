@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-19T11:24:39+00:00",
+  "updated": "2026-12-19T16:26:21+00:00",
   "items": [
+    {
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "source": "BleepingComputer",
+      "published": "2026-12-19T15:26:32+00:00",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "published": "2026-12-19T15:17:34+00:00",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "published": "2026-12-19T12:58:06+00:00",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "source": "SecurityWeek",
+      "published": "2026-12-19T12:24:27+00:00",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
       "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -4749,42 +4785,6 @@
       "source": "BleepingComputer",
       "published": "2026-12-02T08:54:02+00:00",
       "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-      "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-      "source": "SecurityWeek",
-      "published": "2026-12-02T08:15:56+00:00",
-      "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "source": "The Hacker News",
-      "published": "2026-12-02T06:22:12+00:00",
-      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shell",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "source": "BleepingComputer",
-      "published": "2026-12-01T21:59:05+00:00",
-      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "source": "BleepingComputer",
-      "published": "2026-12-01T20:35:25+00:00",
-      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
       "cves": [],
       "software_hints": []
     }
