@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:26:21+00:00",
+  "updated": "2026-12-19T20:49:20+00:00",
   "items": [
     {
       "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
@@ -11,11 +11,20 @@
       "software_hints": []
     },
     {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "published": "2026-12-19T15:26:32+00:00",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
       "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "source": "BleepingComputer",
       "published": "2026-12-19T15:17:34+00:00",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
       "cves": [],
       "software_hints": []
     },
@@ -4776,15 +4785,6 @@
       "source": "The Hacker News",
       "published": "2026-12-02T09:26:17+00:00",
       "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. tow",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Google upgrades Android security and scam protection features",
-      "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-      "source": "BleepingComputer",
-      "published": "2026-12-02T08:54:02+00:00",
-      "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
       "cves": [],
       "software_hints": []
     }
