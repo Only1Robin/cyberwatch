@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T21:30:54+00:00",
+  "updated": "2026-12-19T03:38:37+00:00",
   "items": [
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T22:41:27+00:00",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "FreshBooks takes accounting platform offline after security threat",
       "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
@@ -4776,15 +4785,6 @@
       "source": "BleepingComputer",
       "published": "2026-12-01T17:50:15+00:00",
       "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "source": "The Hacker News",
-      "published": "2026-12-01T16:50:26+00:00",
-      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise y",
       "cves": [],
       "software_hints": []
     }
