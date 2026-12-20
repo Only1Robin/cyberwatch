@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T03:22:22+00:00",
+  "updated": "2026-12-20T11:31:11+00:00",
   "items": [
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "published": "2026-12-20T11:00:00+00:00",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
       "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
@@ -4776,15 +4785,6 @@
       "source": "BleepingComputer",
       "published": "2026-12-02T10:16:28+00:00",
       "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "source": "The Hacker News",
-      "published": "2026-12-02T09:26:17+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. tow",
       "cves": [],
       "software_hints": []
     }
