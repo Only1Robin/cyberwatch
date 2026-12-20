@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T11:31:11+00:00",
+  "updated": "2026-12-20T16:42:47+00:00",
   "items": [
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "published": "2026-12-20T15:26:44+00:00",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
       "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -4776,15 +4785,6 @@
       "source": "SecurityWeek",
       "published": "2026-12-02T10:47:13+00:00",
       "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK&#8217;s Hardest AI Hacking Test Doesn&#8217;t Survive Its First Round appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "FBI warns of scammers impersonating European venture capitalists",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-      "source": "BleepingComputer",
-      "published": "2026-12-02T10:16:28+00:00",
-      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
       "cves": [],
       "software_hints": []
     }
