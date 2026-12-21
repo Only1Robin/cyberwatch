@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-21T00:19:56+00:00",
+  "updated": "2026-12-21T09:59:49+00:00",
   "items": [
+    {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "source": "SecurityWeek",
+      "published": "2026-12-21T09:50:31+00:00",
+      "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "source": "SecurityWeek",
+      "published": "2026-12-21T08:37:18+00:00",
+      "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "source": "SecurityWeek",
+      "published": "2026-12-21T08:26:35+00:00",
+      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "source": "The Hacker News",
+      "published": "2026-12-21T07:27:23+00:00",
+      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies w",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T03:53:54+00:00",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -4740,51 +4785,6 @@
       "source": "SecurityWeek",
       "published": "2026-12-02T11:50:57+00:00",
       "summary": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-      "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-      "source": "SecurityWeek",
-      "published": "2026-12-02T11:33:56+00:00",
-      "summary": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "HPE warns of hardcoded credentials in Networking COP platform",
-      "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-      "source": "BleepingComputer",
-      "published": "2026-12-02T11:31:04+00:00",
-      "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "source": "The Hacker News",
-      "published": "2026-12-02T11:30:00+00:00",
-      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thin",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-      "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-      "source": "SecurityWeek",
-      "published": "2026-12-02T10:55:11+00:00",
-      "summary": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-      "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-      "source": "SecurityWeek",
-      "published": "2026-12-02T10:47:13+00:00",
-      "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK&#8217;s Hardest AI Hacking Test Doesn&#8217;t Survive Its First Round appeared first on SecurityWeek.",
       "cves": [],
       "software_hints": []
     }
