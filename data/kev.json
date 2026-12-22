@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T09:47:22+00:00",
+  "updated": "2026-12-22T18:40:01+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-152070",
       "vendor": "Acronis",
@@ -2276,7 +2292,7 @@
     {
       "cve": "CVE-2026-20122",
       "vendor": "Cisco",
-      "product": "Catalyst SD-WAN Manger",
+      "product": "Catalyst SD-WAN Manager",
       "name": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
       "dateAdded": "2026-04-20",
       "ransomwareUse": "Unknown"
@@ -2384,22 +2400,6 @@
       "name": "Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability",
       "dateAdded": "2026-04-13",
       "ransomwareUse": "Known"
-    },
-    {
-      "cve": "CVE-2023-36424",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Out-of-Bounds Read Vulnerability",
-      "dateAdded": "2026-04-13",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2020-9715",
-      "vendor": "Adobe",
-      "product": "Acrobat",
-      "name": "Adobe Acrobat Use-After-Free Vulnerability",
-      "dateAdded": "2026-04-13",
-      "ransomwareUse": "Unknown"
     }
   ]
 }

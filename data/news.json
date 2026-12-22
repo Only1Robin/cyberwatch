@@ -1,6 +1,168 @@
 {
-  "updated": "2026-12-22T09:47:25+00:00",
+  "updated": "2026-12-22T18:40:04+00:00",
   "items": [
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T17:42:41+00:00",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and m",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T17:31:20+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it i",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T16:33:51+00:00",
+      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T16:32:08+00:00",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T15:36:47+00:00",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T14:53:38+00:00",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has bee",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Game Over: Continue?",
+      "link": "https://www.securityweek.com/game-over-continue/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T14:30:00+00:00",
+      "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T13:47:29+00:00",
+      "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T13:33:46+00:00",
+      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T12:26:58+00:00",
+      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T12:18:55+00:00",
+      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T12:17:34+00:00",
+      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T12:01:04+00:00",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for auth",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+      "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T11:52:33+00:00",
+      "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T11:11:31+00:00",
+      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T10:50:26+00:00",
+      "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs&#8217; Pricing for Cyber Defense appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T10:05:05+00:00",
+      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
       "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
@@ -11,11 +173,20 @@
       "software_hints": []
     },
     {
-      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
       "source": "BleepingComputer",
       "published": "2026-12-22T09:01:11+00:00",
       "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T08:51:20+00:00",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt rou",
       "cves": [],
       "software_hints": []
     },
@@ -37,7 +208,9 @@
       "cves": [
         "CVE-2026-145459"
       ],
-      "software_hints": []
+      "software_hints": [
+        "Apple iOS and iPadOS"
+      ]
     },
     {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -48,7 +221,9 @@
       "cves": [
         "CVE-2026-145459"
       ],
-      "software_hints": []
+      "software_hints": [
+        "Apple iOS and iPadOS"
+      ]
     },
     {
       "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
@@ -686,7 +861,9 @@
       "cves": [
         "CVE-2026-138442"
       ],
-      "software_hints": []
+      "software_hints": [
+        "ServiceNow ServiceNow AI Platform"
+      ]
     },
     {
       "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
@@ -4606,183 +4783,6 @@
       "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
       "cves": [],
       "software_hints": []
-    },
-    {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T19:21:39+00:00",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T18:23:43+00:00",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user ",
-      "cves": [
-        "CVE-2026-139281"
-      ],
-      "software_hints": []
-    },
-    {
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T17:45:35+00:00",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding mal",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T17:43:10+00:00",
-      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the in",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T17:24:41+00:00",
-      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, a",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T17:04:49+00:00",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poin",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T16:51:28+00:00",
-      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-      "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T16:04:12+00:00",
-      "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T15:01:11+00:00",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T14:14:17+00:00",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T14:13:09+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives ",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-      "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T13:51:00+00:00",
-      "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T13:30:00+00:00",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T12:34:55+00:00",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is si",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-      "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T12:23:15+00:00",
-      "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-      "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T12:13:50+00:00",
-      "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches &#8216;Django4Shell&#8217; Flaw Leading to RCE appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T12:03:32+00:00",
-      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach ",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T12:01:49+00:00",
-      "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "CISA Advisories",
-      "published": "2026-12-03T12:00:00+00:00",
-      "summary": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses si",
-      "cves": [
-        "CVE-2026-87887"
-      ],
-      "software_hints": [
-        "Acronis Acronis Backup"
-      ]
     }
   ]
 }
