@@ -1,6 +1,73 @@
 {
-  "updated": "2026-12-22T02:31:21+00:00",
+  "updated": "2026-12-22T09:47:25+00:00",
   "items": [
+    {
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T09:44:41+00:00",
+      "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T09:01:11+00:00",
+      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T07:33:08+00:00",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "source": "SecurityWeek",
+      "published": "2026-12-22T07:06:58+00:00",
+      "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek.",
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "software_hints": []
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T02:39:40+00:00",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciou",
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "software_hints": []
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T02:28:11+00:00",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. ",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22T02:26:28+00:00",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual acti",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
@@ -155,7 +222,7 @@
       "software_hints": []
     },
     {
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
       "source": "The Hacker News",
       "published": "2026-12-21T12:29:54+00:00",
@@ -4716,71 +4783,6 @@
       "software_hints": [
         "Acronis Acronis Backup"
       ]
-    },
-    {
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T11:33:14+00:00",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-      "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T10:54:19+00:00",
-      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-      "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T10:32:11+00:00",
-      "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T10:20:08+00:00",
-      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T09:33:45+00:00",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher D",
-      "cves": [
-        "CVE-2026-137330"
-      ],
-      "software_hints": []
-    },
-    {
-      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-      "link": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-      "source": "SecurityWeek",
-      "published": "2026-12-03T09:29:48+00:00",
-      "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T09:08:34+00:00",
-      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "cves": [],
-      "software_hints": []
     }
   ]
 }
