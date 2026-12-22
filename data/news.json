@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-21T20:43:19+00:00",
+  "updated": "2026-12-22T02:31:21+00:00",
   "items": [
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "published": "2026-12-21T23:05:56+00:00",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T23:00:16+00:00",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "source": "BleepingComputer",
+      "published": "2026-12-21T21:02:55+00:00",
+      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
       "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
@@ -4752,33 +4779,6 @@
       "source": "BleepingComputer",
       "published": "2026-12-03T09:08:34+00:00",
       "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T08:56:46+00:00",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attem",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T07:25:58+00:00",
-      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "source": "The Hacker News",
-      "published": "2026-12-03T07:03:36+00:00",
-      "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic sy",
       "cves": [],
       "software_hints": []
     }
