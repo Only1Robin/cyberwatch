@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-22T18:40:04+00:00",
+  "updated": "2026-12-23T00:58:15+00:00",
   "items": [
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T22:32:06+00:00",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T21:25:12+00:00",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "source": "BleepingComputer",
+      "published": "2026-12-22T18:50:58+00:00",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
@@ -126,6 +153,21 @@
       "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for auth",
       "cves": [],
       "software_hints": []
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilitie",
+      "cves": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "software_hints": [
+        "ServiceNow ServiceNow AI Platform",
+        "Apple iOS and iPadOS"
+      ]
     },
     {
       "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
@@ -4745,42 +4787,6 @@
       "source": "The Hacker News",
       "published": "2026-12-04T04:19:14+00:00",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing ",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "published": "2026-12-04T01:08:48+00:00",
-      "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T22:14:03+00:00",
-      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T21:39:06+00:00",
-      "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "source": "BleepingComputer",
-      "published": "2026-12-03T21:04:26+00:00",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
       "cves": [],
       "software_hints": []
     }
