@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-24T01:05:22+00:00",
+  "updated": "2026-12-24T09:46:32+00:00",
   "items": [
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source": "The Hacker News",
+      "published": "2026-12-24T09:24:19+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "published": "2026-12-24T09:24:16+00:00",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vul",
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "software_hints": []
+    },
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "source": "SecurityWeek",
+      "published": "2026-12-24T08:59:53+00:00",
+      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "published": "2026-12-24T06:32:03+00:00",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, ch",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "source": "SecurityWeek",
+      "published": "2026-12-24T06:29:15+00:00",
+      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek.",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News",
+      "published": "2026-12-24T05:48:28+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
@@ -4727,64 +4783,6 @@
       "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weakness",
       "cves": [],
       "software_hints": []
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T17:28:53+00:00",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "source": "BleepingComputer",
-      "published": "2026-12-05T15:05:15+00:00",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "source": "BleepingComputer",
-      "published": "2026-12-05T14:10:19+00:00",
-      "summary": "[...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T11:17:01+00:00",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will se",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T11:16:48+00:00",
-      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
-      "published": "2026-12-05T11:04:59+00:00",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVS",
-      "cves": [
-        "CVE-2026-58072"
-      ],
-      "software_hints": [
-        "Veeam Service Provider Console"
-      ]
     }
   ]
 }
