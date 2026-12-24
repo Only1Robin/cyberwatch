@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-23T18:35:10+00:00",
+  "updated": "2026-12-24T01:05:19+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "dateAdded": "2026-12-23",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-23",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-23",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "dateAdded": "2026-12-23",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-138442",
       "vendor": "ServiceNow",
@@ -2368,38 +2400,6 @@
       "name": "Microsoft Office Remote Code Execution",
       "dateAdded": "2026-04-14",
       "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-32201",
-      "vendor": "Microsoft",
-      "product": "SharePoint Server",
-      "name": "Microsoft SharePoint Server Improper Input Validation Vulnerability",
-      "dateAdded": "2026-04-14",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2012-1854",
-      "vendor": "Microsoft",
-      "product": "Visual Basic for Applications (VBA)",
-      "name": "Microsoft Visual Basic for Applications Insecure Library Loading Vulnerability",
-      "dateAdded": "2026-04-13",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-60710",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Link Following Vulnerability",
-      "dateAdded": "2026-04-13",
-      "ransomwareUse": "Known"
-    },
-    {
-      "cve": "CVE-2023-21529",
-      "vendor": "Microsoft",
-      "product": "Exchange Server",
-      "name": "Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability",
-      "dateAdded": "2026-04-13",
-      "ransomwareUse": "Known"
     }
   ]
 }
