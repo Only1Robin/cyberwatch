@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-26T09:20:58+00:00",
+  "updated": "2026-12-26T17:14:47+00:00",
   "items": [
+    {
+      "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T16:49:38+00:00",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T15:32:34+00:00",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "BleepingComputer",
+      "published": "2026-12-26T14:31:40+00:00",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "cves": [],
+      "software_hints": []
+    },
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "published": "2026-12-26T08:47:44+00:00",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
       "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
@@ -4723,44 +4759,6 @@
       "source": "The Hacker News",
       "published": "2026-12-07T13:44:30+00:00",
       "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts th",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-      "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-      "source": "SecurityWeek",
-      "published": "2026-12-07T13:25:47+00:00",
-      "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "source": "The Hacker News",
-      "published": "2026-12-07T12:56:26+00:00",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Succe",
-      "cves": [
-        "CVE-2026-125690"
-      ],
-      "software_hints": []
-    },
-    {
-      "title": "US Power Giant NRG Reveals Customer Data Theft",
-      "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-      "source": "SecurityWeek",
-      "published": "2026-12-07T12:49:10+00:00",
-      "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "source": "BleepingComputer",
-      "published": "2026-12-07T12:21:42+00:00",
-      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
       "cves": [],
       "software_hints": []
     }
