@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26T00:50:08+00:00",
+  "updated": "2026-12-26T09:20:58+00:00",
   "items": [
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "published": "2026-12-26T06:46:11+00:00",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10",
+      "cves": [],
+      "software_hints": []
+    },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -4752,15 +4761,6 @@
       "source": "BleepingComputer",
       "published": "2026-12-07T12:21:42+00:00",
       "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-      "cves": [],
-      "software_hints": []
-    },
-    {
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-      "source": "SecurityWeek",
-      "published": "2026-12-07T12:00:38+00:00",
-      "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.",
       "cves": [],
       "software_hints": []
     }
