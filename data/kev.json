@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-28T10:45:47+00:00",
+  "updated": "2026-12-28T21:55:05+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-28",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "dateAdded": "2026-12-28",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-28",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-156442",
       "vendor": "Quantum",
@@ -2375,30 +2399,6 @@
       "product": "KACE Systems Management Appliance (SMA)",
       "name": "Quest KACE Systems Management Appliance (SMA) Improper Authentication Vulnerability",
       "dateAdded": "2026-04-20",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2024-27199",
-      "vendor": "JetBrains",
-      "product": "TeamCity",
-      "name": "JetBrains TeamCity Relative Path Traversal Vulnerability",
-      "dateAdded": "2026-04-20",
-      "ransomwareUse": "Known"
-    },
-    {
-      "cve": "CVE-2026-34197",
-      "vendor": "Apache",
-      "product": "ActiveMQ",
-      "name": "Apache ActiveMQ Improper Input Validation Vulnerability",
-      "dateAdded": "2026-04-16",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2009-0238",
-      "vendor": "Microsoft",
-      "product": "Office",
-      "name": "Microsoft Office Remote Code Execution",
-      "dateAdded": "2026-04-14",
       "ransomwareUse": "Unknown"
     }
   ]
