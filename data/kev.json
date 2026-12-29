@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-29T14:27:20+00:00",
+  "updated": "2026-12-29T21:41:54+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-161211",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-52728",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2020-15175",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "dateAdded": "2026-12-29",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-149358",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "dateAdded": "2026-12-29",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-152654",
       "vendor": "SonicWall",
@@ -2366,38 +2398,6 @@
       "vendor": "Kentico",
       "product": "Kentico Xperience",
       "name": "Kentico Xperience Path Traversal Vulnerability",
-      "dateAdded": "2026-04-20",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2023-27351",
-      "vendor": "PaperCut",
-      "product": "NG/MF",
-      "name": "PaperCut NG/MF Improper Authentication Vulnerability",
-      "dateAdded": "2026-04-20",
-      "ransomwareUse": "Known"
-    },
-    {
-      "cve": "CVE-2025-48700",
-      "vendor": "Synacor",
-      "product": "Zimbra Collaboration Suite (ZCS)",
-      "name": "Synacor Zimbra Collaboration Suite (ZCS) Cross-site Scripting Vulnerability",
-      "dateAdded": "2026-04-20",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-20128",
-      "vendor": "Cisco",
-      "product": "Catalyst SD-WAN Manager",
-      "name": "Cisco Catalyst SD-WAN Manager Storing Passwords in a Recoverable Format Vulnerability",
-      "dateAdded": "2026-04-20",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-32975",
-      "vendor": "Quest",
-      "product": "KACE Systems Management Appliance (SMA)",
-      "name": "Quest KACE Systems Management Appliance (SMA) Improper Authentication Vulnerability",
       "dateAdded": "2026-04-20",
       "ransomwareUse": "Unknown"
     }
