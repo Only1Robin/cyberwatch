@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-30T13:34:18+00:00",
+  "updated": "2026-12-30T21:00:24+00:00",
   "items": [
+    {
+      "cve": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-30",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-30",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "dateAdded": "2026-12-30",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "dateAdded": "2026-12-30",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-94182",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "dateAdded": "2026-12-30",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "dateAdded": "2026-12-30",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "dateAdded": "2026-12-30",
+      "ransomwareUse": "Unknown"
+    },
+    {
+      "cve": "CVE-2026-160619",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "dateAdded": "2026-12-30",
+      "ransomwareUse": "Unknown"
+    },
     {
       "cve": "CVE-2026-161211",
       "vendor": "Validator",
@@ -2335,70 +2399,6 @@
       "product": "DIR-823X",
       "name": "D-Link DIR-823X Command Injection Vulnerability",
       "dateAdded": "2026-04-24",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2024-7399",
-      "vendor": "Samsung",
-      "product": "MagicINFO 9 Server",
-      "name": "Samsung MagicINFO 9 Server Path Traversal Vulnerability",
-      "dateAdded": "2026-04-24",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2024-57728",
-      "vendor": "SimpleHelp",
-      "product": "SimpleHelp",
-      "name": "SimpleHelp Path Traversal Vulnerability",
-      "dateAdded": "2026-04-24",
-      "ransomwareUse": "Known"
-    },
-    {
-      "cve": "CVE-2024-57726",
-      "vendor": "SimpleHelp",
-      "product": "SimpleHelp",
-      "name": "SimpleHelp Missing Authorization Vulnerability",
-      "dateAdded": "2026-04-24",
-      "ransomwareUse": "Known"
-    },
-    {
-      "cve": "CVE-2026-39987",
-      "vendor": "Marimo",
-      "product": "Marimo",
-      "name": "Marimo Remote Code Execution Vulnerability",
-      "dateAdded": "2026-04-23",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-33825",
-      "vendor": "Microsoft",
-      "product": "Defender",
-      "name": "Microsoft Defender Insufficient Granularity of Access Control Vulnerability",
-      "dateAdded": "2026-04-22",
-      "ransomwareUse": "Known"
-    },
-    {
-      "cve": "CVE-2026-20122",
-      "vendor": "Cisco",
-      "product": "Catalyst SD-WAN Manager",
-      "name": "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability",
-      "dateAdded": "2026-04-20",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2026-20133",
-      "vendor": "Cisco",
-      "product": "Catalyst SD-WAN Manager",
-      "name": "Cisco Catalyst SD-WAN Manager Exposure of Sensitive Information to an Unauthorized Actor Vulnerability",
-      "dateAdded": "2026-04-20",
-      "ransomwareUse": "Unknown"
-    },
-    {
-      "cve": "CVE-2025-2749",
-      "vendor": "Kentico",
-      "product": "Kentico Xperience",
-      "name": "Kentico Xperience Path Traversal Vulnerability",
-      "dateAdded": "2026-04-20",
       "ransomwareUse": "Unknown"
     }
   ]
